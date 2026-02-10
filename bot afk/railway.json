@@ -1,0 +1,17 @@
+{
+  "$schema": "https://railway.app/schema.json",
+  "build": {
+    "builder": "NIXPACKS",
+    "nixpacksPlan": {
+      "build": {
+        "aptPackages": ["ffmpeg"]
+      }
+    }
+  },
+  "deploy": {
+    "startCommand": "python botafk.py",
+    "healthcheckPath": "/",
+    "healthcheckTimeout": 10,
+    "restartPolicyType": "always"
+  }
+}

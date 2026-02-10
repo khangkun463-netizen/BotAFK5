@@ -1,0 +1,17 @@
+{
+  "name": "discord-afk-bot",
+  "description": "Discord AFK Voice Bot",
+  "logo": "",
+  "repository": "",
+  "env": {},
+  "build": {
+    "commands": {
+      "default": "pip install -r requirements.txt"
+    }
+  },
+  "run": {
+    "commands": [
+      "python botafk.py"
+    ]
+  }
+}
